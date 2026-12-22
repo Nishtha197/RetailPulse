@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rp-bg: #111315;
+  --color-rp-sidebar: #151819;
+  --color-rp-card: #1B1F20;
+  --color-rp-card-elevated: #222827;
+  --color-rp-primary: #10B981;
+  --color-rp-secondary: #A3B18A;
+  --color-rp-highlight: #E5A84B;
+  --color-rp-text: #E8EAE6;
+  --color-rp-text-muted: #929B95;
+  --color-rp-border: rgba(255, 255, 255, 0.08);
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Manrope', 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+  body {
+    background-color: #111315;
+    color: #E8EAE6;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Manrope', sans-serif;
+  }
+}
+
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111315;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.4);
+}
+
+/* Emerald subtle glow animation */
+.glow-emerald {
+  box-shadow: 0 0 25px -5px rgba(16, 185, 129, 0.15);
+}
+
+.glow-emerald-hover:hover {
+  box-shadow: 0 0 30px -5px rgba(16, 185, 129, 0.25);
+  border-color: rgba(16, 185, 129, 0.35);
+}
